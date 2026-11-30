@@ -82,8 +82,21 @@ const translations = {
             "Shaadi, reception ya kisi bhi khaas occasion ke liye ek comfortable aur elegant space.",
 
 
-        guests:
-            "Guests Capacity",
+        // Inside your Hinglish translations object:
+entryGateTitle: "Entry Gate",
+entryGateDescription: "Grand aur welcoming entrance aapke guests ke liye.",
+entryGatePageTitle: "Entry Gate | Sadhana Utsav Vatika",
+entryGateLabel: "ENTRY GATE",
+entryGateDetailTitle: "A Grand Welcome For Your Guests",
+entryGateDetailDescription: "Sadhana Utsav Vatika ka wide aur beautifully decorated entrance jo aapke special occasion ko ek sundar shuruat deta hai.",
+entryGatePointsTitle: "Entry Gate Highlights",
+entryGatePoint1: "Guests aur baraat ke smooth arrival ke liye wide entrance path.",
+entryGatePoint2: "Natural flowers, leaves aur decorative kapdon ke saath elegant lighting aur decoration setup.",
+entryGatePoint3: "Road aur parking area se seedha aur aasaan direct access.",
+entryGatePoint4: "Gate par dedicated security aur welcome coordination ki suvidha.",
+entryGatePoint5: "Dwarpuja jaise traditional rituals ke liye spacious welcome area.",
+entryGateGalleryLabel: "ENTRY GATE GALLERY",
+entryGateGalleryTitle: "Glimpses Of Our Entrance",
 
         mainHallTitle:
             "Main Hall",
@@ -191,6 +204,8 @@ stageGalleryTitle:
 
         acDescription:
             "Comfortable atmosphere for your guests.",
+
+        acCapacity: "2000+ guest capacity",
 
         parkingTitle:
             "Valet Parking",
@@ -452,6 +467,9 @@ callUs: "Call Us",
 whatsappTitle: "WhatsApp",
 whatsappDesc: "Message us for booking & pricing",
 addressTitle: "Address",
+addressLine1:"Sadhana Utsav Vatika",
+addressLine2: "SMPAI Inter College Rd,Bakiabad",
+addressLine3: "Bharwal, Chunar, Mirzapur, Uttar Pradesh 231304",
 visitingHoursTitle: "Venue Visit Timings",
 visitingHoursDesc: "07:00 AM to 07:00 PM (Open All Days)"
     },
@@ -505,8 +523,20 @@ visitingHoursDesc: "07:00 AM to 07:00 PM (Open All Days)"
             "शादी, रिसेप्शन या किसी भी खास अवसर के लिए एक आरामदायक और सुंदर स्थान।",
 
 
-        guests:
-            "अतिथि क्षमता",
+        entryGateTitle: "प्रवेश द्वार",
+entryGateDescription: "आपके मेहमानों के स्वागत के लिए भव्य और आकर्षक प्रवेश द्वार।",
+entryGatePageTitle: "प्रवेश द्वार | साधना उत्सव वाटिका",
+entryGatePageTitleText: "प्रवेश द्वार",
+entryGateDetailTitle: "आपके मेहमानों का भव्य स्वागत",
+entryGateDetailDescription: "साधना उत्सव वाटिका का चौड़ा और खूबसूरती से सजा हुआ प्रवेश द्वार जो आपके खास अवसर को एक शाही शुरुआत देता है।",
+entryGatePointsTitle: "प्रवेश द्वार की विशेषताएं",
+entryGatePoint1: "मेहमानों और बारात के सहज आगमन के लिए चौड़ा प्रवेश मार्ग।",
+entryGatePoint2: "प्राकृतिक फूलों, पत्तियों और सजावटी कपड़ों के साथ आकर्षक लाइटिंग और सजावट की व्यवस्था।",
+entryGatePoint3: "सड़क और पार्किंग क्षेत्र से सीधा और आसान रास्ता।",
+entryGatePoint4: "प्रवेश द्वार पर समर्पित सुरक्षा और स्वागत समन्वय की व्यवस्था।",
+entryGatePoint5: "द्वारपूजा जैसी पारंपरिक रस्मों के लिए विशाल स्वागत क्षेत्र।",
+entryGateGalleryLabel: "प्रवेश द्वार गैलरी",
+entryGateGalleryTitle: "हमारे प्रवेश द्वार की झलकियां",
 
         mainHallTitle:
             "मुख्य हॉल",
@@ -615,6 +645,8 @@ stageGalleryTitle:
 
         acDescription:
             "आपके मेहमानों के लिए आरामदायक वातावरण।",
+
+        acCapacity: "2000+ मेहमानों की क्षमता",
 
         parkingTitle:
             "पार्किंग सुविधा",
@@ -878,6 +910,9 @@ callUs: "कॉल करें",
 whatsappTitle: "व्हाट्सएप",
 whatsappDesc: "बुकिंग और प्राइसिंग के लिए हमें मैसेज करें",
 addressTitle: "पता",
+addressLine1: "साधना उत्सव वाटिका",
+addressLine2: "एस एम पी ए आई इंटर कॉलेज रोड",
+addressLine3: "भरवल, चुनार, मिर्जापुर, उत्तर प्रदेश 231304",
 visitingHoursTitle: "वेन्यू देखने का समय",
 visitingHoursDesc: "सुबह 07:00 बजे से रात 07:00 बजे तक (रोज़ाना)"
     }
